@@ -5,7 +5,7 @@ Live site: https://mrbowes.github.io/8kgaming/
 
 
 - `index.html` is the whole site: one self-contained page, no build step.
-- Desktop (1180px+): top-down pixel arcade room over a glass floor with animated roads.
+- Desktop (1180px+): isometric arcade room with 3D cabinets along the back wall and cocktail tables on the carpet.
 - Smaller screens: flat, straight-on cabinets.
 
 To add a game, copy a cabinet block in `index.html` (desktop room and mobile list) and change its name, color and URL.
