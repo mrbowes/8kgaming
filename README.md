@@ -4,7 +4,7 @@ Storefront site for 8K Arcade (80s Kids Gaming).
 
 Live site: https://mrbowes.github.io/8kgaming/
 
-The whole page is one pixel-art illustration of an isometric night arcade (480×270, scaled up with `image-rendering: pixelated`). Each lit cabinet is a clickable hotspot that opens its game; the "SAY HI!" poster by the prize counter is the contact link.
+The whole page is one pixel-art illustration of a night arcade, drawn straight-on / top-down (Stardew-style) (480×270, scaled up with `image-rendering: pixelated`). Each lit cabinet is a clickable hotspot that opens its game; the "SAY HI!" poster by the prize counter is the contact link.
 
 - `index.html`: the page. Hotspots are `<a class="hs">` elements with `clip-path` polygons in % of the image.
 - `img/arcade_a.png`, `img/arcade_b.png`: the two animation frames (blinking lights, moving screen sprites).
